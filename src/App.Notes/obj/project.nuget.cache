@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "hGM3MOP7WF0=",
+  "dgSpecHash": "5Qku55hlL8E=",
   "success": true,
-  "projectFilePath": "C:\\Users\\willi\\OneDrive\\Documentos\\Faculdade\\Dev 3\\app\\App.Notes\\src\\App.Notes\\App.Notes.csproj",
+  "projectFilePath": "C:\\Users\\willi\\OneDrive\\Documentos\\Faculdade\\Dev 3\\app\\app-notes\\src\\App.Notes\\App.Notes.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\willi\\.nuget\\packages\\fluentvalidation\\12.0.0\\fluentvalidation.12.0.0.nupkg.sha512",
     "C:\\Users\\willi\\.nuget\\packages\\microsoft.aspnetcore.authentication.jwtbearer\\8.0.2\\microsoft.aspnetcore.authentication.jwtbearer.8.0.2.nupkg.sha512",

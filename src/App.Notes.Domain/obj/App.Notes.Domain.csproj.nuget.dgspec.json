@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\willi\\OneDrive\\Documentos\\Faculdade\\Dev 3\\app\\App.Notes\\src\\App.Notes.Domain\\App.Notes.Domain.csproj": {}
+    "C:\\Users\\willi\\OneDrive\\Documentos\\Faculdade\\Dev 3\\app\\app-notes\\src\\App.Notes.Domain\\App.Notes.Domain.csproj": {}
   },
   "projects": {
-    "C:\\Users\\willi\\OneDrive\\Documentos\\Faculdade\\Dev 3\\app\\App.Notes\\src\\App.Notes.Domain\\App.Notes.Domain.csproj": {
+    "C:\\Users\\willi\\OneDrive\\Documentos\\Faculdade\\Dev 3\\app\\app-notes\\src\\App.Notes.Domain\\App.Notes.Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\willi\\OneDrive\\Documentos\\Faculdade\\Dev 3\\app\\App.Notes\\src\\App.Notes.Domain\\App.Notes.Domain.csproj",
+        "projectUniqueName": "C:\\Users\\willi\\OneDrive\\Documentos\\Faculdade\\Dev 3\\app\\app-notes\\src\\App.Notes.Domain\\App.Notes.Domain.csproj",
         "projectName": "App.Notes.Domain",
-        "projectPath": "C:\\Users\\willi\\OneDrive\\Documentos\\Faculdade\\Dev 3\\app\\App.Notes\\src\\App.Notes.Domain\\App.Notes.Domain.csproj",
+        "projectPath": "C:\\Users\\willi\\OneDrive\\Documentos\\Faculdade\\Dev 3\\app\\app-notes\\src\\App.Notes.Domain\\App.Notes.Domain.csproj",
         "packagesPath": "C:\\Users\\willi\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\willi\\OneDrive\\Documentos\\Faculdade\\Dev 3\\app\\App.Notes\\src\\App.Notes.Domain\\obj\\",
+        "outputPath": "C:\\Users\\willi\\OneDrive\\Documentos\\Faculdade\\Dev 3\\app\\app-notes\\src\\App.Notes.Domain\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
