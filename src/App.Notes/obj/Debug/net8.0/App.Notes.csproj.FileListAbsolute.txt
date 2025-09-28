@@ -120,8 +120,8 @@ C:\Users\willi\OneDrive\Documentos\Faculdade\Dev 3\app\App.Notes\src\App.Notes\o
 C:\Users\willi\OneDrive\Documentos\Faculdade\Dev 3\app\App.Notes\src\App.Notes\obj\Debug\net8.0\App.Notes.genruntimeconfig.cache
 C:\Users\willi\OneDrive\Documentos\Faculdade\Dev 3\app\App.Notes\src\App.Notes\obj\Debug\net8.0\ref\App.Notes.dll
 C:\Users\willi\OneDrive\Documentos\Faculdade\Dev 3\app\app-notes\src\App.Notes\bin\Debug\net8.0\appsettings.Development.json
-C:\Users\willi\OneDrive\Documentos\Faculdade\Dev 3\app\app-notes\src\App.Notes\bin\Debug\net8.0\App.Notes.staticwebassets.endpoints.json
 C:\Users\willi\OneDrive\Documentos\Faculdade\Dev 3\app\app-notes\src\App.Notes\bin\Debug\net8.0\appsettings.json
+C:\Users\willi\OneDrive\Documentos\Faculdade\Dev 3\app\app-notes\src\App.Notes\bin\Debug\net8.0\App.Notes.staticwebassets.endpoints.json
 C:\Users\willi\OneDrive\Documentos\Faculdade\Dev 3\app\app-notes\src\App.Notes\bin\Debug\net8.0\App.Notes.exe
 C:\Users\willi\OneDrive\Documentos\Faculdade\Dev 3\app\app-notes\src\App.Notes\bin\Debug\net8.0\App.Notes.deps.json
 C:\Users\willi\OneDrive\Documentos\Faculdade\Dev 3\app\app-notes\src\App.Notes\bin\Debug\net8.0\App.Notes.runtimeconfig.json

@@ -13,21 +13,22 @@ public class NoteRepository : INoteRepository
 
     public async Task<Note?> GetAsync(Guid id, CancellationToken ct) => await _db.Notes.FindAsync(new object?[] { id }, ct);
 
-    public async Task<IReadOnlyList<Note>> ListAsync(string? search, bool? favorite, CancellationToken ct)
+    public async Task<IReadOnlyList<Note>> SearchAll(string? search, bool? favorite, CancellationToken ct)
     {
-        var query = _db.Notes.AsQueryable();
+        IQueryable<Note> query = _db.Notes.AsNoTracking();
 
         if (!string.IsNullOrWhiteSpace(search))
         {
-            search = search.Trim();
-            query = query.Where(note => note.Title.Contains(search) || (note.Content != null && note.Content.Contains(search)));
+            search = $"%{search.Trim()}%";
+            query = query.Where(q => EF.Functions.Like(q.Title, search) || (q.Content != null && EF.Functions.Like(q.Content!, search)));
         }
 
-        if (favorite.HasValue) query = query.Where(n => n.Favorite == favorite.Value);
+        if (favorite == true)
+        {
+            query = query.Where(n => n.Favorite);
+        }
 
-        query = query.OrderByDescending(n => n.Favorite).ThenByDescending(n => n.UpdatedAt);
-
-        return await query.ToListAsync(ct);
+        return await query.ToListAsync();
     }
 
     public Task RemoveAsync(Note note, CancellationToken ct)

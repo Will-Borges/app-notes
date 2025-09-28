@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "C:\\Users\\willi\\OneDrive\\Documentos\\Faculdade\\Dev 3\\app\\app-notes\\src\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{23C42F79-6627-4211-92CC-4ECEEED8AAC8}|App.Notes\\App.Notes.csproj|c:\\users\\willi\\onedrive\\documentos\\faculdade\\dev 3\\app\\app-notes\\src\\app.notes\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23C42F79-6627-4211-92CC-4ECEEED8AAC8}|App.Notes\\App.Notes.csproj|solutionrelative:app.notes\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{23C42F79-6627-4211-92CC-4ECEEED8AAC8}|App.Notes\\App.Notes.csproj|c:\\users\\willi\\onedrive\\documentos\\faculdade\\dev 3\\app\\app-notes\\src\\app.notes\\controllers\\notescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{23C42F79-6627-4211-92CC-4ECEEED8AAC8}|App.Notes\\App.Notes.csproj|solutionrelative:app.notes\\controllers\\notescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -11,20 +15,44 @@
       "RelativeMoniker": "D:0:0:{23C42F79-6627-4211-92CC-4ECEEED8AAC8}|App.Notes\\App.Notes.csproj|solutionrelative:app.notes\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{23C42F79-6627-4211-92CC-4ECEEED8AAC8}|App.Notes\\App.Notes.csproj|c:\\users\\willi\\onedrive\\documentos\\faculdade\\dev 3\\app\\app-notes\\src\\app.notes\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{23C42F79-6627-4211-92CC-4ECEEED8AAC8}|App.Notes\\App.Notes.csproj|solutionrelative:app.notes\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{16A3B884-4B6C-4F90-95F0-795941B12788}|App.Notes.Application\\App.Notes.Application.csproj|c:\\users\\willi\\onedrive\\documentos\\faculdade\\dev 3\\app\\app-notes\\src\\app.notes.application\\services\\auth\\jwttokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16A3B884-4B6C-4F90-95F0-795941B12788}|App.Notes.Application\\App.Notes.Application.csproj|solutionrelative:app.notes.application\\services\\auth\\jwttokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{23C42F79-6627-4211-92CC-4ECEEED8AAC8}|App.Notes\\App.Notes.csproj|c:\\users\\willi\\onedrive\\documentos\\faculdade\\dev 3\\app\\app-notes\\src\\app.notes\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{23C42F79-6627-4211-92CC-4ECEEED8AAC8}|App.Notes\\App.Notes.csproj|solutionrelative:app.notes\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{16A3B884-4B6C-4F90-95F0-795941B12788}|App.Notes.Application\\App.Notes.Application.csproj|c:\\users\\willi\\onedrive\\documentos\\faculdade\\dev 3\\app\\app-notes\\src\\app.notes.application\\app.notes.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{16A3B884-4B6C-4F90-95F0-795941B12788}|App.Notes.Application\\App.Notes.Application.csproj|solutionrelative:app.notes.application\\app.notes.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BCAF2D0-5F82-4FD6-BF92-A6F413AF2FAB}|App.Notes.Infrastructure\\App.Notes.Infrastructure.csproj|c:\\users\\willi\\onedrive\\documentos\\faculdade\\dev 3\\app\\app-notes\\src\\app.notes.infrastructure\\persistence\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BCAF2D0-5F82-4FD6-BF92-A6F413AF2FAB}|App.Notes.Infrastructure\\App.Notes.Infrastructure.csproj|solutionrelative:app.notes.infrastructure\\persistence\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BCAF2D0-5F82-4FD6-BF92-A6F413AF2FAB}|App.Notes.Infrastructure\\App.Notes.Infrastructure.csproj|c:\\users\\willi\\onedrive\\documentos\\faculdade\\dev 3\\app\\app-notes\\src\\app.notes.infrastructure\\persistence\\noterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BCAF2D0-5F82-4FD6-BF92-A6F413AF2FAB}|App.Notes.Infrastructure\\App.Notes.Infrastructure.csproj|solutionrelative:app.notes.infrastructure\\persistence\\noterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BCAF2D0-5F82-4FD6-BF92-A6F413AF2FAB}|App.Notes.Infrastructure\\App.Notes.Infrastructure.csproj|c:\\users\\willi\\onedrive\\documentos\\faculdade\\dev 3\\app\\app-notes\\src\\app.notes.infrastructure\\persistence\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BCAF2D0-5F82-4FD6-BF92-A6F413AF2FAB}|App.Notes.Infrastructure\\App.Notes.Infrastructure.csproj|solutionrelative:app.notes.infrastructure\\persistence\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{16A3B884-4B6C-4F90-95F0-795941B12788}|App.Notes.Application\\App.Notes.Application.csproj|c:\\users\\willi\\onedrive\\documentos\\faculdade\\dev 3\\app\\app-notes\\src\\app.notes.application\\services\\auth\\ijwttokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{16A3B884-4B6C-4F90-95F0-795941B12788}|App.Notes.Application\\App.Notes.Application.csproj|solutionrelative:app.notes.application\\services\\auth\\ijwttokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{23C42F79-6627-4211-92CC-4ECEEED8AAC8}|App.Notes\\App.Notes.csproj|c:\\users\\willi\\onedrive\\documentos\\faculdade\\dev 3\\app\\app-notes\\src\\app.notes\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{23C42F79-6627-4211-92CC-4ECEEED8AAC8}|App.Notes\\App.Notes.csproj|solutionrelative:app.notes\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{16A3B884-4B6C-4F90-95F0-795941B12788}|App.Notes.Application\\App.Notes.Application.csproj|c:\\users\\willi\\onedrive\\documentos\\faculdade\\dev 3\\app\\app-notes\\src\\app.notes.application\\usecases\\notes\\searchlistnotes\\listnotes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16A3B884-4B6C-4F90-95F0-795941B12788}|App.Notes.Application\\App.Notes.Application.csproj|solutionrelative:app.notes.application\\usecases\\notes\\searchlistnotes\\listnotes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8D68414-B1D9-48D8-A9C4-385BEDD6431C}|App.Notes.Domain\\App.Notes.Domain.csproj|c:\\users\\willi\\onedrive\\documentos\\faculdade\\dev 3\\app\\app-notes\\src\\app.notes.domain\\interfaces\\inoterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8D68414-B1D9-48D8-A9C4-385BEDD6431C}|App.Notes.Domain\\App.Notes.Domain.csproj|solutionrelative:app.notes.domain\\interfaces\\inoterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23C42F79-6627-4211-92CC-4ECEEED8AAC8}|App.Notes\\App.Notes.csproj|c:\\users\\willi\\onedrive\\documentos\\faculdade\\dev 3\\app\\app-notes\\src\\app.notes\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{23C42F79-6627-4211-92CC-4ECEEED8AAC8}|App.Notes\\App.Notes.csproj|solutionrelative:app.notes\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23C42F79-6627-4211-92CC-4ECEEED8AAC8}|App.Notes\\App.Notes.csproj|c:\\users\\willi\\onedrive\\documentos\\faculdade\\dev 3\\app\\app-notes\\src\\app.notes\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{23C42F79-6627-4211-92CC-4ECEEED8AAC8}|App.Notes\\App.Notes.csproj|solutionrelative:app.notes\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     }
   ],
   "DocumentGroupContainers": [
@@ -34,22 +62,8 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 10,
+          "SelectedChildIndex": 12,
           "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "AuthController.cs",
-              "DocumentMoniker": "C:\\Users\\willi\\OneDrive\\Documentos\\Faculdade\\Dev 3\\app\\app-notes\\src\\App.Notes\\Controllers\\AuthController.cs",
-              "RelativeDocumentMoniker": "App.Notes\\Controllers\\AuthController.cs",
-              "ToolTip": "C:\\Users\\willi\\OneDrive\\Documentos\\Faculdade\\Dev 3\\app\\app-notes\\src\\App.Notes\\Controllers\\AuthController.cs",
-              "RelativeToolTip": "App.Notes\\Controllers\\AuthController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAkAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-27T22:47:00.876Z",
-              "IsPinned": true,
-              "EditorCaption": ""
-            },
             {
               "$type": "Bookmark",
               "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
@@ -76,20 +90,112 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "launchSettings.json",
-              "DocumentMoniker": "C:\\Users\\willi\\OneDrive\\Documentos\\Faculdade\\Dev 3\\app\\app-notes\\src\\App.Notes\\Properties\\launchSettings.json",
-              "RelativeDocumentMoniker": "App.Notes\\Properties\\launchSettings.json",
-              "ToolTip": "C:\\Users\\willi\\OneDrive\\Documentos\\Faculdade\\Dev 3\\app\\app-notes\\src\\App.Notes\\Properties\\launchSettings.json",
-              "RelativeToolTip": "App.Notes\\Properties\\launchSettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-09-27T23:10:58.52Z",
+              "DocumentIndex": 2,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\willi\\OneDrive\\Documentos\\Faculdade\\Dev 3\\app\\app-notes\\src\\App.Notes\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "App.Notes\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\willi\\OneDrive\\Documentos\\Faculdade\\Dev 3\\app\\app-notes\\src\\App.Notes\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "App.Notes\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T22:47:00.876Z",
+              "IsPinned": true,
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 4,
+              "Title": "App.Notes.Application",
+              "DocumentMoniker": "C:\\Users\\willi\\OneDrive\\Documentos\\Faculdade\\Dev 3\\app\\app-notes\\src\\App.Notes.Application\\App.Notes.Application.csproj",
+              "RelativeDocumentMoniker": "App.Notes.Application\\App.Notes.Application.csproj",
+              "ToolTip": "C:\\Users\\willi\\OneDrive\\Documentos\\Faculdade\\Dev 3\\app\\app-notes\\src\\App.Notes.Application\\App.Notes.Application.csproj",
+              "RelativeToolTip": "App.Notes.Application\\App.Notes.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-28T19:10:10.272Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UnitOfWork.cs",
+              "DocumentMoniker": "C:\\Users\\willi\\OneDrive\\Documentos\\Faculdade\\Dev 3\\app\\app-notes\\src\\App.Notes.Infrastructure\\Persistence\\UnitOfWork.cs",
+              "RelativeDocumentMoniker": "App.Notes.Infrastructure\\Persistence\\UnitOfWork.cs",
+              "ToolTip": "C:\\Users\\willi\\OneDrive\\Documentos\\Faculdade\\Dev 3\\app\\app-notes\\src\\App.Notes.Infrastructure\\Persistence\\UnitOfWork.cs",
+              "RelativeToolTip": "App.Notes.Infrastructure\\Persistence\\UnitOfWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T19:05:06.061Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\willi\\OneDrive\\Documentos\\Faculdade\\Dev 3\\app\\app-notes\\src\\App.Notes.Infrastructure\\Persistence\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "App.Notes.Infrastructure\\Persistence\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\willi\\OneDrive\\Documentos\\Faculdade\\Dev 3\\app\\app-notes\\src\\App.Notes.Infrastructure\\Persistence\\AppDbContext.cs",
+              "RelativeToolTip": "App.Notes.Infrastructure\\Persistence\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T19:04:30.842Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "NoteRepository.cs",
+              "DocumentMoniker": "C:\\Users\\willi\\OneDrive\\Documentos\\Faculdade\\Dev 3\\app\\app-notes\\src\\App.Notes.Infrastructure\\Persistence\\NoteRepository.cs",
+              "RelativeDocumentMoniker": "App.Notes.Infrastructure\\Persistence\\NoteRepository.cs",
+              "ToolTip": "C:\\Users\\willi\\OneDrive\\Documentos\\Faculdade\\Dev 3\\app\\app-notes\\src\\App.Notes.Infrastructure\\Persistence\\NoteRepository.cs",
+              "RelativeToolTip": "App.Notes.Infrastructure\\Persistence\\NoteRepository.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwBcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T17:57:35.66Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "JwtTokenService.cs",
+              "DocumentMoniker": "C:\\Users\\willi\\OneDrive\\Documentos\\Faculdade\\Dev 3\\app\\app-notes\\src\\App.Notes.Application\\Services\\Auth\\JwtTokenService.cs",
+              "RelativeDocumentMoniker": "App.Notes.Application\\Services\\Auth\\JwtTokenService.cs",
+              "ToolTip": "C:\\Users\\willi\\OneDrive\\Documentos\\Faculdade\\Dev 3\\app\\app-notes\\src\\App.Notes.Application\\Services\\Auth\\JwtTokenService.cs",
+              "RelativeToolTip": "App.Notes.Application\\Services\\Auth\\JwtTokenService.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAgwBQAAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T17:20:24.909Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\willi\\OneDrive\\Documentos\\Faculdade\\Dev 3\\app\\app-notes\\src\\App.Notes\\Program.cs",
+              "RelativeDocumentMoniker": "App.Notes\\Program.cs",
+              "ToolTip": "C:\\Users\\willi\\OneDrive\\Documentos\\Faculdade\\Dev 3\\app\\app-notes\\src\\App.Notes\\Program.cs",
+              "RelativeToolTip": "App.Notes\\Program.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAC8AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T22:31:49.361Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "NotesController.cs",
+              "DocumentMoniker": "C:\\Users\\willi\\OneDrive\\Documentos\\Faculdade\\Dev 3\\app\\app-notes\\src\\App.Notes\\Controllers\\NotesController.cs",
+              "RelativeDocumentMoniker": "App.Notes\\Controllers\\NotesController.cs",
+              "ToolTip": "C:\\Users\\willi\\OneDrive\\Documentos\\Faculdade\\Dev 3\\app\\app-notes\\src\\App.Notes\\Controllers\\NotesController.cs",
+              "RelativeToolTip": "App.Notes\\Controllers\\NotesController.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAkwDUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T22:47:27.883Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\Users\\willi\\OneDrive\\Documentos\\Faculdade\\Dev 3\\app\\app-notes\\src\\App.Notes\\appsettings.json",
               "RelativeDocumentMoniker": "App.Notes\\appsettings.json",
@@ -97,45 +203,57 @@
               "RelativeToolTip": "App.Notes\\appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-09-27T22:51:18.024Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-27T22:51:18.024Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 12,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\willi\\OneDrive\\Documentos\\Faculdade\\Dev 3\\app\\app-notes\\src\\App.Notes\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "App.Notes\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\willi\\OneDrive\\Documentos\\Faculdade\\Dev 3\\app\\app-notes\\src\\App.Notes\\Properties\\launchSettings.json",
+              "RelativeToolTip": "App.Notes\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-27T23:10:58.52Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
               "Title": "IJwtTokenService.cs",
               "DocumentMoniker": "C:\\Users\\willi\\OneDrive\\Documentos\\Faculdade\\Dev 3\\app\\app-notes\\src\\App.Notes.Application\\Services\\Auth\\IJwtTokenService.cs",
               "RelativeDocumentMoniker": "App.Notes.Application\\Services\\Auth\\IJwtTokenService.cs",
               "ToolTip": "C:\\Users\\willi\\OneDrive\\Documentos\\Faculdade\\Dev 3\\app\\app-notes\\src\\App.Notes.Application\\Services\\Auth\\IJwtTokenService.cs",
               "RelativeToolTip": "App.Notes.Application\\Services\\Auth\\IJwtTokenService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-27T22:50:54.247Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "NotesController.cs",
-              "DocumentMoniker": "C:\\Users\\willi\\OneDrive\\Documentos\\Faculdade\\Dev 3\\app\\app-notes\\src\\App.Notes\\Controllers\\NotesController.cs",
-              "RelativeDocumentMoniker": "App.Notes\\Controllers\\NotesController.cs",
-              "ToolTip": "C:\\Users\\willi\\OneDrive\\Documentos\\Faculdade\\Dev 3\\app\\app-notes\\src\\App.Notes\\Controllers\\NotesController.cs",
-              "RelativeToolTip": "App.Notes\\Controllers\\NotesController.cs",
-              "ViewState": "AgIAADsAAAAAAAAAAAAjwEQAAAAwAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-27T22:47:27.883Z",
+              "WhenOpened": "2025-09-27T22:50:54.247Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\willi\\OneDrive\\Documentos\\Faculdade\\Dev 3\\app\\app-notes\\src\\App.Notes\\Program.cs",
-              "RelativeDocumentMoniker": "App.Notes\\Program.cs",
-              "ToolTip": "C:\\Users\\willi\\OneDrive\\Documentos\\Faculdade\\Dev 3\\app\\app-notes\\src\\App.Notes\\Program.cs",
-              "RelativeToolTip": "App.Notes\\Program.cs",
-              "ViewState": "AgIAADYAAAAAAAAAAAAAAD4AAAArAAAAAAAAAA==",
+              "DocumentIndex": 10,
+              "Title": "INoteRepository.cs",
+              "DocumentMoniker": "C:\\Users\\willi\\OneDrive\\Documentos\\Faculdade\\Dev 3\\app\\app-notes\\src\\App.Notes.Domain\\Interfaces\\INoteRepository.cs",
+              "RelativeDocumentMoniker": "App.Notes.Domain\\Interfaces\\INoteRepository.cs",
+              "ToolTip": "C:\\Users\\willi\\OneDrive\\Documentos\\Faculdade\\Dev 3\\app\\app-notes\\src\\App.Notes.Domain\\Interfaces\\INoteRepository.cs",
+              "RelativeToolTip": "App.Notes.Domain\\Interfaces\\INoteRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAcAAAAnAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-27T22:31:49.361Z",
+              "WhenOpened": "2025-09-28T18:35:45.594Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ListNotes.cs",
+              "DocumentMoniker": "C:\\Users\\willi\\OneDrive\\Documentos\\Faculdade\\Dev 3\\app\\app-notes\\src\\App.Notes.Application\\UseCases\\Notes\\SearchListNotes\\ListNotes.cs",
+              "RelativeDocumentMoniker": "App.Notes.Application\\UseCases\\Notes\\SearchListNotes\\ListNotes.cs",
+              "ToolTip": "C:\\Users\\willi\\OneDrive\\Documentos\\Faculdade\\Dev 3\\app\\app-notes\\src\\App.Notes.Application\\UseCases\\Notes\\SearchListNotes\\ListNotes.cs",
+              "RelativeToolTip": "App.Notes.Application\\UseCases\\Notes\\SearchListNotes\\ListNotes.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T18:36:01.752Z",
               "EditorCaption": ""
             }
           ]

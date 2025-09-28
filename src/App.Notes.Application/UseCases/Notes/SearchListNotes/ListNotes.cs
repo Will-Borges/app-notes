@@ -7,7 +7,7 @@ public class ListNotes(
 {
     public async Task<IReadOnlyList<NoteDto>> Execute(string? search, bool? favorite, CancellationToken ct)
     {
-        var list = await noteRepository.ListAsync(search, favorite, ct);
+        var list = await noteRepository.SearchAll(search, favorite, ct);
 
         return list.Select(n => new NoteDto(n.Id, n.Title, n.Content, n.Favorite, n.UpdatedAt)).ToList();
     }

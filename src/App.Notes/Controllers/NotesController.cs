@@ -41,7 +41,7 @@ public class NotesController(
         try
         {
             var response = await searchNote.Execute(id, ct);
-            return response is null ? NotFound() : Ok(response);
+            return response is null ? StatusCode(400, "Not found") : Ok(response);
         }
         catch (Exception ex)
         {
@@ -71,7 +71,7 @@ public class NotesController(
         try
         {
             var ok = await updateNote.Execute(id, body.Title, body.Content, ct);
-            return ok ? NoContent() : NotFound();
+            return ok ? Ok("Update with success.") : NotFound("Not found.");
         }
         catch (Exception ex)
         {
@@ -86,7 +86,7 @@ public class NotesController(
         try
         {
             var ok = await deleteNote.Execute(id, ct);
-            return ok ? NoContent() : NotFound();
+            return ok ? Ok("Deleted with success.") : NotFound();
         }
         catch (Exception ex)
         {
@@ -100,7 +100,7 @@ public class NotesController(
         try
         {
             var ok = await toggleFavorite.Execute(id, ct);
-            return ok ? NoContent() : NotFound();
+            return ok ? Ok("Favorited with success.") : NotFound();
         }
         catch (Exception ex)
         {
